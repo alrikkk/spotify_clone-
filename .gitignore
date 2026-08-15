@@ -1,0 +1,12 @@
+# Freebuff tool state — contains local conversation/workspace data. Never commit.
+.freebuff/
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Node / build artifacts (not used, but keep the repo clean)
+node_modules/
+dist/
+build/
