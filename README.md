@@ -1,5 +1,6 @@
 # Spotify Clone
 
+Testing out Freebuff 
 A self-contained, dependency-free Spotify-style web app — everything lives in a single `index.html` (HTML + CSS + vanilla JS inlined). Open it in any browser; no build step, no install.
 
 ## Features
